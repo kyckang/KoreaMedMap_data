@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-27 03:13 KST",
+  "pharmacies": 25331,
+  "hospitals": 78777,
+  "pharmacies_dropped": 76,
+  "hospitals_dropped": 252,
+  "pharmacies_verified": 0,
+  "hospitals_verified": 0,
+  "hospitals_with_specialty": 76126,
+  "holidays": 46,
+  "db_bytes": 29147136,
+  "gz_bytes": 10367258,
+  "sha": {
+    "med.db.bin": "976c07a779d7ecb3"
+  }
+}
